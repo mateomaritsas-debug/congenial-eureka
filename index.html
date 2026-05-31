@@ -1,0 +1,49 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coded Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+    <main>
+        <p>I built this entire website by writing code from scratch!</p>
+        <button id="alertBtn">Click Me</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+stylebody {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    text-align: center;
+    padding: 50px;
+}
+
+header h1 {
+    color: #2c3e50;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+script.js
+document.getElementById('alertBtn').addEventListener('click', function() {
+    alert('Hello! Thanks for testing my code.');
+});
